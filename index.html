@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SportsHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SportsHub</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#blogs">Blogs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to SportsHub</h2>
+  <p>Your daily dose of sports analysis ⚽🏏</p>
+</section>
+
+<section id="blogs">
+  <h2>Latest Articles</h2>
+  <div class="blog-container">
+
+    <div class="card">
+      <h3>MI vs RCB Match Analysis</h3>
+      <p>Who dominated and what went wrong?</p>
+      <button onclick="likePost(this)">👍 Like</button>
+      <span>0</span>
+    </div>
+
+    <div class="card">
+      <h3>Top 5 Players This Season</h3>
+      <p>Rising stars you must watch.</p>
+      <button onclick="likePost(this)">👍 Like</button>
+      <span>0</span>
+    </div>
+
+    <div class="card">
+      <h3>Match Prediction: CSK vs KKR</h3>
+      <p>Who will win? Our prediction inside.</p>
+      <button onclick="likePost(this)">👍 Like</button>
+      <span>0</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a sports enthusiast sharing match analysis and insights.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <input type="text" placeholder="Your Name"><br><br>
+  <input type="email" placeholder="Your Email"><br><br>
+  <textarea placeholder="Your Message"></textarea><br><br>
+  <button onclick="submitForm()">Send</button>
+</section>
+
+<footer>
+  <p>© 2026 SportsHub</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
